@@ -6,10 +6,10 @@ An app for learning the Tsakonika dialect of Greek language (a dialect that has 
 ## Screenshots
 see https://github.com/Zoomicon/iLearnTsakonika_Gallery/tree/main/Gallery/Assets/Images/Screenshots
 
-## Platforms
-* Windows
-* MacOS-X
-* iOS (iPhone/iPad)
-* Android
+## Supported Platforms
+* [Windows](https://apps.microsoft.com/detail/9nsj8gw0rtld) 7+
+* [Android](https://play.google.com/store/apps/details?id=com.zoomicon.ilearntsakonika.app) 5+
+* iOS 10+
+* [MacOS-X](https://apps.apple.com/gr/app/ilearntsakonika/id6755818063?l=el) 11+
 
-see [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/releases)
+see available [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/releases)
