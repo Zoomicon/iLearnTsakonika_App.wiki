@@ -11,3 +11,5 @@ see https://github.com/Zoomicon/iLearnTsakonika_Gallery/tree/main/Gallery/Assets
 * MacOS-X
 * iOS (iPhone/iPad)
 * Android
+
+see [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/Releases)
