@@ -5,7 +5,7 @@ An app for learning the Tsakonika dialect of Greek language (a dialect that has 
 
 ## Screenshots
 
-![https://github.com/Zoomicon/iLearnTsakonika_Gallery/tree/main/Gallery/Assets/Images/Screenshots](https://github.com/Zoomicon/iLearnTsakonika_Gallery/blob/main/Gallery/Assets/Images/Screens/landing_page.gif)
+![](https://github.com/Zoomicon/iLearnTsakonika_Gallery/blob/main/Gallery/Assets/Images/Screens/landing_page.gif)
 
 see https://github.com/Zoomicon/iLearnTsakonika_Gallery/tree/main/Gallery/Assets/Images/Screenshots
 
