@@ -1,1 +1,6 @@
-...
+* [Windows](https://apps.microsoft.com/detail/9nsj8gw0rtld) 7+ (for Windows 7 see [Releases](https://github.com/Zoomicon/iLearnTsakonika/releases))
+* [Android](https://play.google.com/store/apps/details?id=com.zoomicon.ilearntsakonika.app) 5+
+* [iOS](https://apps.apple.com/gr/app/ilearntsakonika/id6755818063?l=el) 10+
+* [MacOS-X](https://apps.apple.com/gr/app/ilearntsakonika/id6755818063?l=el) 11+
+
+see available [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/releases)
