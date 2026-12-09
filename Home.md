@@ -16,3 +16,7 @@ see available [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/release
 ![](https://github.com/Zoomicon/iLearnTsakonika_Gallery/blob/main/Gallery/Assets/Images/Screens/landing_page.gif)
 
 see https://github.com/Zoomicon/iLearnTsakonika_Gallery/tree/main/Gallery/Assets/Images/Screenshots
+
+## Content
+
+The app pulls content dynamically from the game's [gallery](https://github.com/Zoomicon/iLearnTsakonika_Gallery) repository
