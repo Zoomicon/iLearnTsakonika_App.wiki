@@ -4,3 +4,5 @@
 * [MacOS-X](https://apps.apple.com/gr/app/ilearntsakonika/id6755818063?l=el) 11+
 
 see available [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/releases)
+
+[< Home](https://github.com/Zoomicon/iLearnTsakonika/wiki)
