@@ -6,9 +6,9 @@ Welcome to the iLearnTsakonika_App wiki!
 iLearnTsakonika is an app for learning the Tsakonian dialect of Greek language (Tsakonika is a dialect that has evolved from Ancient Greek Doric dialect).
 Users learn Tsakonika through interactive comics with audio dialogues and learning excercises for vocabulary and grammar.
 
-## [Supported Platforms]
+[Supported Platforms]
 
-## [Screenshots]
+[Screenshots]
 
 ## Content
 
