@@ -15,7 +15,7 @@ see available [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/release
 
 ![](https://github.com/Zoomicon/iLearnTsakonika_Gallery/blob/main/Gallery/Assets/Images/Screens/landing_page.gif)
 
-see https://github.com/Zoomicon/iLearnTsakonika_Gallery/tree/main/Gallery/Assets/Images/Screenshots
+see [here](Screenshots)
 
 ## Content
 
