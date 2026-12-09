@@ -3,7 +3,7 @@ Welcome to the iLearnTsakonika_App wiki!
 ![](https://github.com/Zoomicon/iLearnTsakonika_Gallery/blob/main/Gallery/Assets/Images/Screens/landing_page.gif)
 
 ## About
-An app for learning the Tsakonika dialect of Greek language (a dialect that has evolved from Ancient Greek Doric dialect)
+iLearnTsakonika is an app for learning the Tsakonika dialect of Greek language (a dialect that has evolved from Ancient Greek Doric dialect)
 
 ## Supported Platforms
 * [Windows](https://apps.microsoft.com/detail/9nsj8gw0rtld) 7+ (for Windows 7 see [Releases](https://github.com/Zoomicon/iLearnTsakonika/releases))
