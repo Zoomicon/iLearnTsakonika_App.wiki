@@ -1,5 +1,3 @@
-Welcome to the iLearnTsakonika_App wiki!
-
 # iLearnTsakonika
 
 ![](https://github.com/Zoomicon/iLearnTsakonika_Gallery/blob/main/Gallery/Assets/Images/Screens/landing_page.gif)
