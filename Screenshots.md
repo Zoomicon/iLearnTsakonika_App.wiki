@@ -9,3 +9,6 @@
 ![Beginner welcome vocabulary](https://raw.githubusercontent.com/Zoomicon/iLearnTsakonika_Gallery/main/Gallery/Assets/Images/Screenshots/Windows/Beginner/Welcome/Vocabulary/Beginner_Welcome_Vocabulary.el.png "Beginner welcome vocabulary")
 
 ![Beginner welcome grammar](https://raw.githubusercontent.com/Zoomicon/iLearnTsakonika_Gallery/main/Gallery/Assets/Images/Screenshots/Windows/Beginner/Welcome/Grammar/Beginner_Welcome_Grammar.el.png "Beginner welcome grammar")
+
+[more...](https://github.com/Zoomicon/iLearnTsakonika_Gallery/tree/main/Gallery/Assets/Images/Screenshots)
+
