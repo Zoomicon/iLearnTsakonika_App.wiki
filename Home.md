@@ -19,4 +19,4 @@ see https://github.com/Zoomicon/iLearnTsakonika_Gallery/tree/main/Gallery/Assets
 
 ## Content
 
-The app pulls content dynamically from the game's [gallery](https://github.com/Zoomicon/iLearnTsakonika_Gallery) repository
+The app pulls content dynamically from the app's [gallery](https://github.com/Zoomicon/iLearnTsakonika_Gallery) repository
